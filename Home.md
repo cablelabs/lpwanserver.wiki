@@ -1,3 +1,4 @@
 Welcome to the lpwanserver wiki!
 
-[Microservices Architecture Goal]()
+
+[Microservices Architecture Plan](Microservices Architecture Plan)
